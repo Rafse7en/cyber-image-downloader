@@ -1,0 +1,37 @@
+{
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png"
+    },
+    "default_popup": "popup.html",
+    "default_title": "Cyber Image Downloader"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "description": "Save every image on a page in one click. Gallery preview, single ZIP, or Downloads folder. Works in Chrome, Brave, and Edge.",
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "icons": {
+    "128": "icons/icon128.png",
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png"
+  },
+  "manifest_version": 3,
+  "name": "Cyber Image Downloader",
+  "options_ui": {
+    "open_in_tab": true,
+    "page": "gallery.html"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "downloads",
+    "offscreen"
+  ],
+  "version": "2.0.1"
+}
