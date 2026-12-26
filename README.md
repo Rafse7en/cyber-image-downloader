@@ -1,8 +1,14 @@
 # Cyber Image Downloader
 
-A free Chrome extension to download all images from any web page in one click. Also works in Brave and Microsoft Edge. Local, private, no tracking. Built by CyberSage Technologies.
+Save every image on a page in one click. A free, local, private browser extension by CyberSage Technologies for Chrome, Brave, and Edge.
 
-![Cyber Image Downloader](icons/icon128.png)
+![Cyber Image Downloader](docs/promo-marquee-1400x560.png)
+
+## Screenshots
+
+![Save 172 images as one ZIP](docs/screenshot-1-1280x800.png)
+
+![Every image on the page, one click](docs/screenshot-2-1280x800.png)
 
 ## What it does
 
