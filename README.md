@@ -1,14 +1,34 @@
-# Cyber Image Downloader
+<p align="center">
+  <img src="docs/promo-marquee-1400x560.png" width="100%" alt="Cyber Image Downloader. Save every image on a page in one click.">
+</p>
 
-Save every image on a page in one click. A free, local, private browser extension by CyberSage Technologies for Chrome, Brave, and Edge.
+<p align="center">
+  A free Chrome extension to download all images from any web page in one click.<br>
+  Also works in Brave and Microsoft Edge. Local, private, no tracking.
+</p>
 
-![Cyber Image Downloader](docs/promo-marquee-1400x560.png)
+<p align="center">
+  <a href="#install"><img alt="Chrome" src="https://img.shields.io/badge/Chrome-extension-1C1C1C?style=flat&labelColor=080808&logo=googlechrome&logoColor=white"></a>
+  <a href="#install"><img alt="Brave" src="https://img.shields.io/badge/Brave-supported-1C1C1C?style=flat&labelColor=080808&logo=brave&logoColor=white"></a>
+  <a href="#install"><img alt="Edge" src="https://img.shields.io/badge/Edge-supported-1C1C1C?style=flat&labelColor=080808&logo=microsoftedge&logoColor=white"></a>
+  <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/license-MIT-EDEDED?style=flat&labelColor=080808"></a>
+</p>
 
-## Screenshots
+<p align="center">
+  <a href="https://cybersalazar.com">Website</a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://cybersalazar.com/privacy.html">Privacy</a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/Rafse7en/cyber-image-downloader/issues">Issues</a>
+</p>
 
-![Save 172 images as one ZIP](docs/screenshot-1-1280x800.png)
+<p align="center">
+  <img src="docs/screenshot-1-1280x800.png" width="100%" alt="172 images found on the page, ready to save as one ZIP">
+</p>
 
-![Every image on the page, one click](docs/screenshot-2-1280x800.png)
+<p align="center">
+  <img src="docs/screenshot-2-1280x800.png" width="100%" alt="Every image on the page listed, one click to save them all">
+</p>
 
 ## What it does
 
