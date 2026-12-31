@@ -50,7 +50,7 @@ Local only. No account, no analytics, no tracking, no remote code. The extension
 
 ## Install
 
-Chrome Web Store: in review, link lands here on approval.
+Chrome Web Store: [Cyber Image Downloader v2.0.1](https://chromewebstore.google.com/detail/lcgjmfgcblejldomlfdpijoedpnmeicj), published December 27, 2026.
 
 Manual: download this repo, open `chrome://extensions` (or `brave://extensions`), enable Developer mode, choose "Load unpacked", select the folder.
 
